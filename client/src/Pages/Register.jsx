@@ -18,7 +18,7 @@ export default function Register() {
     setLoading(true);
 
     try {
-      await axios.post("http://localhost:4000/api/register", {
+      await axios.post("https://ai-chatbot-using-mern-fullstack.onrender.com/api/register", {
         name,
         email,
         password,

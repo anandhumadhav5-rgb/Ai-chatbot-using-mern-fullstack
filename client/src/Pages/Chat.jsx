@@ -5,7 +5,7 @@ import ReactMarkdown from "react-markdown";
 import { Bot, Send, Sun, Moon, LogOut, Copy, Check, FileTextSparkles } from "lucide-react";
 import "./Chat.css";
 
-const API_URL = "http://localhost:4000/api";
+const API_URL = "https://ai-chatbot-using-mern-fullstack.onrender.com/api";
 
 const STARTER_PROMPTS = [
   "Give me 3 creative MERN project ideas",

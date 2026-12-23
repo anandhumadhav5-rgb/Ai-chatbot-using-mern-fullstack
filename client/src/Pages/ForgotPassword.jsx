@@ -3,7 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
 import "./ForgotPassword.css";
 
-const API_URL = "http://localhost:4000/api";
+const API_URL = "https://ai-chatbot-using-mern-fullstack.onrender.com/api";
 
 export default function ForgotPassword() {
   const [step, setStep] = useState(1); // 1 = Send OTP, 2 = Verify OTP & Reset

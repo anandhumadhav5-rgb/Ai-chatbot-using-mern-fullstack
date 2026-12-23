@@ -16,7 +16,7 @@ export default function Login() {
     setLoading(true);
 
     try {
-  const res = await axios.post("http://localhost:4000/api/login", {
+  const res = await axios.post("https://ai-chatbot-using-mern-fullstack.onrender.com/api/login", {
     email,
     password,
   });
@@ -34,7 +34,7 @@ export default function Login() {
 
 
     try {
-      const res = await axios.post("http://localhost:4000/api/login", {
+      const res = await axios.post("https://ai-chatbot-using-mern-fullstack.onrender.com/api/login", {
         email,
         password,
       });
